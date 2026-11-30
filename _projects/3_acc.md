@@ -199,16 +199,16 @@ Le date degli esami per l'anno accademico 2025/2026 sono elencate di seguito. La
             <td>Lezione 16 25/11/26</td>
             <td>Teoremi di incompletezza di Goedel.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture16_2627.pdf" target="_blank">PDF</a>]</td>
-        </tr>
-        <!---                          
+        </tr>                          
         <tr>
-            <td>Lezione 17 21/11/25</td>
-            <td>Complessità di tempo.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture17_2526.pdf" target="_blank">PDF</a>]</td>
-        </tr>                               
+            <td>Lezione 17 27/11/26</td>
+            <td>Complessità di tempo. Le classi P ed EXP. Esempi di problemi in P.</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture17_2627.pdf" target="_blank">PDF</a>]</td>
+        </tr>
+        <!---                                       
         <tr>
             <td>Lezione 18 26/11/25</td>
-            <td>Le classi P ed EXP. Esempi di problemi in P. Soddisfacibilità. 2-SAT in P.</td>
+            <td>Soddisfacibilità. 2-SAT in P.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture18_2526.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <tr>

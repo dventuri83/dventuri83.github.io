@@ -90,9 +90,11 @@ Project (30%), oral exam (70%).
 </li>
 <li> Chapter 5: Proof systems [<a href="https://dventuri83.github.io/assets/pdf/05_ZK.pdf">pdf</a>].
 </li>
-<li> Chapter 6: Bitcoin & altcoins [<a href="">pdf</a>].
+<li> Chapter 6: Bitcoin [<a href="https://dventuri83.github.io/assets/pdf/06_Bitcoin.pdf">pdf</a>].
 </li>
-<li> Chapter 7: Secure multiparty computation [<a href="">pdf</a>].
+<li> Chapter 7: Altcoins [<a href="https://dventuri83.github.io/assets/pdf/07_Alt_Curr.pdf">pdf</a>].
+</li>
+<li> Chapter 8: Secure multiparty computation [<a href="https://dventuri83.github.io/assets/pdf/08_MPC.pdf">pdf</a>].
 </li>
 </ul>
 
@@ -234,16 +236,16 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
             <td>Lecture 17 24/11/26</td>
             <td>Interactive proofs. Zero-knowledge proofs. Computational zero-knowledge proofs for all of NP using FHE.</td>
             <td>Chapter 6</td>
+        </tr>        
+        <tr>
+            <td>Lecture 18 26/11/26</td>
+            <td>Efficient zero knowledge: Sigma protocols. OR composition: witness indistinguishability. Non-interactive zero knowledge.</td>
+            <td>Chapter 6</td>
         </tr>
         <!---        
         <tr>
-            <td>Lecture 18 25/11/25</td>
-            <td>Introduction to Bitcoin. Basic design principles. Mining pools and attacks. Security of Bitcoin. Lightning networks.</td>
-            <td>Chapter 6</td>
-        </tr>
-        <tr>
             <td>Lecture 19 27/11/25</td>
-            <td>Altcoins: Ethereum, Cardano, Algorand, Litecoin.</td>
+            <td>Introduction to Bitcoin. Basic design principles. Mining pools and attacks. Security of Bitcoin. Lightning networks. Altcoins: Ethereum, Cardano, Algorand, Litecoin.</td>
             <td>Chapter 7</td>
         </tr>
         <tr>
