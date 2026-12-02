@@ -230,7 +230,7 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
         <tr>
             <td>Lecture 16 19/11/26</td>
             <td>Traitor tracing and computational lower bounds. Differential privacy and game theory.</td>
-            <td>Chapter 6</td>
+            <td>Chapter 5</td>
         </tr>                                      
         <tr>
             <td>Lecture 17 24/11/26</td>
@@ -241,16 +241,16 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
             <td>Lecture 18 26/11/26</td>
             <td>Efficient zero knowledge: Sigma protocols. OR composition: witness indistinguishability. Non-interactive zero knowledge.</td>
             <td>Chapter 6</td>
-        </tr>
-        <!---        
+        </tr>      
         <tr>
-            <td>Lecture 19 27/11/25</td>
-            <td>Introduction to Bitcoin. Basic design principles. Mining pools and attacks. Security of Bitcoin. Lightning networks. Altcoins: Ethereum, Cardano, Algorand, Litecoin.</td>
+            <td>Lecture 19 01/12/26</td>
+            <td>Introduction to Bitcoin. Basic design principles. Mining pools and attacks.</td>
             <td>Chapter 7</td>
         </tr>
+        <!---          
         <tr>
             <td>Lecture 20 02/12/25</td>
-            <td>Altcoins: Filecoin, Zerocash.</td>
+            <td>Security of Bitcoin. Lightning networks. Altcoins: Ethereum, Cardano, Algorand, Litecoin. Altcoins: Filecoin, Zerocash.</td>
             <td>Chapter 7</td>
         </tr>                                                                     
         <tr>

@@ -94,11 +94,15 @@ Le date degli esami per l'anno accademico 2025/2026 sono elencate di seguito. La
 <br>
 <u>05/10/2026:</u> Le lezioni del 28/10/2026 e del 30/10/2026 non avranno luogo.
 <br>
-<u>05/10/2026:</u> La lezione del 13/11/2026 non avrà luogo. Faremo invece lezione il 21/12/2026 (08:00-11:00, Aula RE2 - RM019).
+<u>05/10/2026:</u> La lezione del 13/11/2026 non avrà luogo. 
+<br>
+<u>02/12/2026:</u> A causa dello sciopero nazionale proclamato per la giornata di venerdì, la lezione del 4 dicembre sarà eccezionalmente in modalità ibrida con possibilità di connettersi da remoto a <a href="https://uniroma1.zoom.us/j/82752274393?pwd=4EkNM7bfZsHbw1xmOYnDCqtYtXLaSJ.1">questo link</a>.
+<br>
+<u>03/12/2026:</u> La lezione del 18/12/2026 non avrà luogo. 
+<br>
+<br>
+<u>04/12/2026:</u> Le lezioni di recupero avranno luogo il 21/12/2026 (08:00-13:00, Aula RE2 - RM019).
 <!---
-<br>
-<u>02/10/2025:</u> A causa dello sciopero nazionale proclamato per la giornata di domani, la lezione del 3 ottobre sarà eccezionalmente da remoto a <a href="https://uniroma1.zoom.us/j/85012034183?pwd=UhBbmHbLMAbrBAh09OGjdus4sXOhqM.1">questo link</a>.
-<br>
 <u>30/10/2025:</u> La lezione del 31 ottobre sarà un'esercitazione e avrà luogo in Aula Magna - Viale Regina Elena 295. La lezione del 5 novembre non avrà luogo.
 <br>
 <u>13/11/2025:</u> A causa dello sciopero dei trasporti proclamato per la giornata di domani, la lezione del 14 novembre sarà in presenza ma verrà anche trasmessa da remoto a <a href="https://uniroma1.zoom.us/j/83573624225?pwd=nUcwtO4HlCSSPROGKv9Mlrxr3aT81Y.1">questo link</a>.
@@ -205,16 +209,16 @@ Le date degli esami per l'anno accademico 2025/2026 sono elencate di seguito. La
             <td>Complessità di tempo. Le classi P ed EXP. Esempi di problemi in P.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture17_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
-        <!---                                       
         <tr>
-            <td>Lezione 18 26/11/25</td>
+            <td>Lezione 18 02/12/26</td>
             <td>Soddisfacibilità. 2-SAT in P.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture18_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture18_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
+        <!---                                               
         <tr>
             <td>Lezione 19 03/12/25</td>
             <td>Le classi NP e NEXP. Definizione di NP tramite verificatori. Definizione di NP tramite non-determinismo. Esempi di linguaggi in NP. Equivalenza delle due definizioni di NP.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture19_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture19_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>      
         <tr>
             <td>Lezione 20 05/12/25</td>

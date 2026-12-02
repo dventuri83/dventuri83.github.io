@@ -125,19 +125,18 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
 <br>
 <u>05/10/2026:</u> The lectures on 30/10/2026 and 03/11/2026 will not take place.
 <br>
-<u>04/11/2026:</u> The lecture on 13/11/2026 will not take place. We will instead have additional lectures on 17/12/2026 (09:30-12:30, Aula RE3 - RM019) and on 21/12/2026 (14:00-16:00, Aula RE2 - RM019).
+<u>04/11/2026:</u> The lecture on 13/11/2026 will not take place. 
+<br>
 <u>19/11/2026:</u> Due to the national strike announced for tomorrow, the lecture on November 20 will be hybrid and will additionally be streamed at <a href="https://uniroma1.zoom.us/j/89537441723?pwd=9hEktQe6tMMLRwY2nKR7gXTiTco63i.1">this link</a>.
 <br>
+<u>02/12/2026:</u> Due to the national strike announced for friday, the lecture on December 4 will be hybrid and will additionally be streamed at <a href="https://uniroma1.zoom.us/j/81239042837?pwd=8nI4gXvxSn1aUlIaMjIQN3eMEbQ7HY.1">this link</a>.
+<br>
+<u>03/12/2026:</u> The lecture on 18/12/2026 will not take place.
+<br>
+<u>04/12/2026:</u> We will instead have additional lectures on 17/12/2026 (09:30-12:30, Aula RE3 - RM019), on 21/12/2026 (14:00-16:00, Aula RE2 - RM019) and on 22/12/2026 (10:00-13:00, Aula RE1 - RM019).
+<br>
 <!---
-<u>30/10/2025:</u> The lecture on 04/11/2025 will not take place.
-<br>
-<u>13/11/2025:</u> Due to the transportations strike announced for tomorrow, the lecture on November 14 will take place in person but also exceptionally be streamed at <a href="https://uniroma1.zoom.us/j/81263907289?pwd=2UOa8FQtiBNCWtv01D7BFPrrRV4Is4.1">this link</a>.
-<br>
-<u>27/11/2025:</u> Due to the transportations strike announced for tomorrow, the lecture on November 28 will be exclusively remote at <a href="https://uniroma1.zoom.us/j/85474176836?pwd=ODU8pjAHFJSyZOKKylO71AlwIDoZEh.1">this link</a>.
-<br>
 <u>03/12/2025:</u> The students are invited to express their preference about the last topic to be covered in the final lectures of the course. Please vote only once using <a href="https://forms.gle/yo4HpH77DvUZTLHg9">this link</a>.
-<br>
-<u>11/12/2025:</u> Due to the national strike announced for tomorrow, the lecture on December 12 will take place in person but also exceptionally be streamed at at <a href="https://uniroma1.zoom.us/j/82414082275?pwd=2jT1zMRzmdcDBdQQCjzGFirU62H2dH.1">this link</a>.
 --->
 
 <h2>Lectures</h2>
@@ -230,20 +229,20 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
             <td>Public-key encryption. The ElGamal PKE. RSA PKE.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture16_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
+        <tr>
+            <td>Lecture 17 01/12/26</td>
+            <td>Hash proof systems and IND-CCA security for PKE.</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture17_2627.pdf" target="_blank">PDF</a>]</td>
+        </tr>
         <!---             
         <tr>
-            <td>Lecture 17 21/11/25</td>
-            <td>Digital signatures and universal unforgeability under chosen-message attacks. Public key infrastructures.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture17_2526.pdf" target="_blank">PDF</a>]</td>
-        </tr>
-        <tr>
-            <td>Lecture 18 25/11/25</td>
-            <td>RSA PKE. Digital signatures and universal unforgeability under chosen-message attacks. Public key infrastructures. Full-domain hash signatures and the random oracle model.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture18_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>Lecture 18 04/12/26</td>
+            <td>Hash proof systems and IND-CCA security for PKE (continued).</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture18_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <tr>
             <td>Lecture 19 28/11/25</td>
-            <td>Identification schemes and passive security. The Schnorr protocol. Definitions of honest-verifier zero knowledge and special soundness.</td>
+            <td>Digital signatures and universal unforgeability under chosen-message attacks. Public key infrastructures. RSA PKE. Digital signatures and universal unforgeability under chosen-message attacks. Public key infrastructures. Full-domain hash signatures and the random oracle model. Identification schemes and passive security. The Schnorr protocol. Definitions of honest-verifier zero knowledge and special soundness.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture19_2526.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <tr>
