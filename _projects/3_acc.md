@@ -214,17 +214,17 @@ Le date degli esami per l'anno accademico 2025/2026 sono elencate di seguito. La
             <td>Soddisfacibilità. 2-SAT in P.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture18_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
-        <!---                                               
         <tr>
-            <td>Lezione 19 03/12/25</td>
+            <td>Lezione 19 04/12/26</td>
             <td>Le classi NP e NEXP. Definizione di NP tramite verificatori. Definizione di NP tramite non-determinismo. Esempi di linguaggi in NP. Equivalenza delle due definizioni di NP.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture19_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>      
         <tr>
-            <td>Lezione 20 05/12/25</td>
+            <td>Lezione 20 09/12/26</td>
             <td>NP-completezza. Teorema di Cook-Levin.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture20_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture20_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
+        <!---                                                               
         <tr>
             <td>Lezione 21 10/12/25</td>
             <td>Ulteriori problemi NP-completi. coNP e coNP-completezza.</td>
