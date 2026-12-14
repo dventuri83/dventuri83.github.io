@@ -241,13 +241,13 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
         </tr>
         <tr>
             <td>Lecture 19 11/12/26</td>
-            <td>Full-domain hash signatures and the random oracle model. Identification schemes and passive security. The Schnorr protocol. Definitions of honest-verifier zero knowledge and special soundness.</td>
+            <td>Full-domain hash signatures and the random oracle model. Identification schemes and passive security. The Fiat-Shamir transformation.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture19_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <!---             
         <tr>
             <td>Lecture 20 02/12/25</td>
-            <td>Proof that honest-verifier zero knowledge and special soundness imply passive security. Fiat-Shamir signatures.</td>
+            <td>Proof that honest-verifier zero knowledge and special soundness imply passive security. The Schnorr protocol. Definitions of honest-verifier zero knowledge and special soundness.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture20_2526.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <tr>
