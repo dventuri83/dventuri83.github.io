@@ -115,24 +115,21 @@ While we will not follow a single book; the following sources are suggested as r
 As part of the exam, students are required to solve a small project and present their project work during the exam. Reach out to me by email after choosing a topic of preference (among those covered in the course) in order to get an assignment. Collaboration among students is welcome.
 
 <h2>Exams</h2>
-The exam dates for academic year 2026/2027 will appear below when available.
-<!---
 The exam dates for academic year 2025/2026 are indicated below. Please always register via Infostud.
 <br>
-<u><em>Exam 1</em></u>. Date: 15/01/26. Aula: G50 (Viale Regina Elena 295). Starting time: 10:00.
+<u><em>Exam 1</em></u>. Date: 11/01/27. Aula: G0 (Viale Regina Elena 295). Starting time: 09:00.
 <br>
-<u><em>Exam 2</em></u>. Date: 11/02/26. Aula: G50 (Viale Regina Elena 295). Starting time: 10:00.
+<u><em>Exam 2</em></u>. Date: 10/02/27. Aula: G27 (Viale Regina Elena 295). Starting time: 09:00.
 <br>
-<u><em>Exam 3</em></u>. Reserved to part-time and working students (you must make a formal request to the secretariat; registration via Infostud is still required). Date: 30/03/26. Aula: G29 (Viale Regina Elena 295). Starting time: 10:00.
+<u><em>Exam 3</em></u>. Reserved to part-time and working students (you must make a formal request to the secretariat; registration via Infostud is still required). Date: TBD. Aula: TBD. Starting time: TBD.
 <br>
-<u><em>Exam 4</em></u>. Date: 08/06/26. Aula: G50 (Viale Regina Elena 295). Starting time: 14:00.
+<u><em>Exam 4</em></u>. Date: 10/06/27. Aula: G29 (Viale Regina Elena 295). Starting time: 09:00.
 <br>
-<u><em>Exam 5</em></u>. Date: 15/07/26. Aula: G50 (Viale Regina Elena 295). Starting time: 10:00.
+<u><em>Exam 5</em></u>. Date: 08/07/27. Aula: G29 (Viale Regina Elena 295). Starting time: 09:00.
 <br>
-<u><em>Exam 6</em></u>. Date: 10/09/26. Aula: G50 (Viale Regina Elena 295). Starting time: 10:00.
+<u><em>Exam 6</em></u>. Date: 15/09/27. Aula: G29 (Viale Regina Elena 295). Starting time: 09:00.
 <br>
-<u><em>Exam 7</em></u>. Reserved to part-time and working students (you must make a formal request to the secretariat; registration in Infostud is still required). Date: TBA. Aula: TBA. Starting time: TBA.
---->
+<u><em>Exam 7</em></u>. Reserved to part-time and working students (you must make a formal request to the secretariat; registration in Infostud is still required). Date: TBD. Aula: TBD. Starting time: TBD.
 
 <h2>Announcements</h2>
 <u>20/09/2026:</u> The course will start on September 24, 2026.
@@ -246,23 +243,23 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
             <td>Lecture 19 01/12/26</td>
             <td>Introduction to Bitcoin. Basic design principles. Mining pools and attacks.</td>
             <td>Chapter 7</td>
-        </tr>
-        <!---          
+        </tr> 
         <tr>
-            <td>Lecture 20 02/12/25</td>
-            <td>Security of Bitcoin. Lightning networks. Altcoins: Ethereum, Cardano, Algorand, Litecoin. Altcoins: Filecoin, Zerocash.</td>
+            <td>Lecture 20 15/12/26</td>
+            <td>Security of Bitcoin. Lightning networks. Altcoins: Cardano and Algorand.</td>
             <td>Chapter 7</td>
         </tr>                                                                     
         <tr>
-            <td>Lecture 21 04/12/25</td>
-            <td>Introduction to multi-party computation. Coin tossing and oblivious transfer.</td>
+            <td>Lecture 21 17/12/26</td>
+            <td>Altcoins: Algorand and Zerocash. Introduction to multi-party computation. Coin tossing and oblivious transfer.</td>
             <td>Chapter 8</td>
         </tr>
         <tr>
-            <td>Lecture 22 09/12/25</td>
+            <td>Lecture 22 22/12/26</td>
             <td>Yao's protocol for semi-honest and malicious adversaries.</td>
             <td>Chapter 8</td>
         </tr>
+        <!---                 
         <tr>
             <td>Lecture 23 11/12/25</td>
             <td>Secret sharing. MPC with honest majority.</td>

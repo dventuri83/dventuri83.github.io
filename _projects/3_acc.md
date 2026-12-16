@@ -68,26 +68,21 @@ Gli appunti che seguono, relativi a un'edizione passata del corso, possono anche
 </ul>
 
 <h2>Esami</h2>
-Le date degli esami per l'anno accademico 2026/2027 appariranno di seguito non appena disponibili.
+Le date degli esami per l'anno accademico 2026/2027 sono elencate di seguito. La registrazione su Infostud è obbligatoria.
 <br>
-<u><em>Esame 0</em></u>. Riservato agli studenti part-time e fuori corso dello scorso anno accademico (compilare il modulo di richiesta in segreteria; ricordarsi di registrarsi comunque su Infostud). Data: 30/10/2026. Aula: 4 De Lollis (RM158). Orario: 08:30-11:30. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame07_2526_scores.pdf">pdf</a>]. 
-<!---
-Le date degli esami per l'anno accademico 2025/2026 sono elencate di seguito. La registrazione su Infostud è obbligatoria.
+<u><em>Esame 1</em></u>. Data: 13/01/27. Aula: 3L (RM018). Orario: 09:00-12:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame01_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Esame 1</em></u>. Data: 12/01/26. Aula: 11 (RM005). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame01_2526_scores.pdf">pdf</a>].
+<u><em>Esame 2</em></u>. Data: 11/02/27. Aula: 3L (RM018). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame02_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Esame 2</em></u>. Data: 09/02/26. Aula: 3L (RM018). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame02_2526_scores.pdf">pdf</a>].
+<u><em>Esame 3</em></u>. Riservato agli studenti part-time e fuori corso (compilare il modulo di richiesta in segreteria; ricordarsi di registrarsi comunque su Infostud). Data: TBD. Aula: TBD. Orario: TBD. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame03_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Esame 3</em></u>. Riservato agli studenti part-time e fuori corso (compilare il modulo di richiesta in segreteria; ricordarsi di registrarsi comunque su Infostud). Data: 31/03/26. Aula: 1L (RM018). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame03_2526_scores.pdf">pdf</a>].
+<u><em>Esame 4</em></u>. Data: 09/06/27. Aula: 1L (RM018). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame04_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Esame 4</em></u>. Data: 08/06/26. Aula: 3L (RM018). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame04_2526_scores.pdf">pdf</a>].
+<u><em>Esame 5</em></u>. Data: 07/07/27. Aula: 4 De Lollis (RM158). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame05_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Esame 5</em></u>. Data: 13/07/26. Aula: 3L (RM018). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame05_2526_scores.pdf">pdf</a>].
+<u><em>Esame 6</em></u>. Data: 13/09/27. Aula: 1L (RM018). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame06_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Esame 6</em></u>. Data: 07/09/26. Aula: 3L (RM018). Orario: 10:00-13:00. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame06_2526_scores.pdf">pdf</a>].
-<br>
-<u><em>Esame 7</em></u>. Riservato agli studenti part-time e fuori corso (compilare il modulo di richiesta in segreteria; ricordarsi di registrarsi comunque su Infostud). Data: TBA. Aula: TBA. Orario: TBA. <em>Voti</em> [<a href="https://dventuri83.github.io/">pdf</a>].
---->
+<u><em>Esame 7</em></u>. Riservato agli studenti part-time e fuori corso (compilare il modulo di richiesta in segreteria; ricordarsi di registrarsi comunque su Infostud). Data: TBD. Aula: TBD. Orario: TBD. <em>Voti</em> [<a href="https://dventuri83.github.io/assets/pdf/acc_esame07_2627_scores.pdf">pdf</a>].
 
 <h2>Avvisi</h2>
 <u>20/09/2026:</u> Il corso inizierà il 23 settembre 2026.
@@ -101,7 +96,7 @@ Le date degli esami per l'anno accademico 2025/2026 sono elencate di seguito. La
 <u>03/12/2026:</u> La lezione del 18/12/2026 non avrà luogo. 
 <br>
 <br>
-<u>04/12/2026:</u> Le lezioni di recupero avranno luogo il 21/12/2026 (08:00-13:00, Aula RE2 - RM019).
+<u>16/12/2026:</u> Le lezioni di recupero avranno luogo il 21/12/2026 (08:00-13:00, Aula RE2 - RM019) e il 22/12/2026 (10:00-13:00, Aula RE1 - RM019).
 <!---
 <u>30/10/2025:</u> La lezione del 31 ottobre sarà un'esercitazione e avrà luogo in Aula Magna - Viale Regina Elena 295. La lezione del 5 novembre non avrà luogo.
 <br>
@@ -228,23 +223,21 @@ Le date degli esami per l'anno accademico 2025/2026 sono elencate di seguito. La
             <td>Lezione 21 11/12/26</td>
             <td>Ulteriori problemi NP-completi. Conseguenze di P = NP.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture21_2627.pdf" target="_blank">PDF</a>]</td>
-        </tr>
-        <!---                                                                    
+        </tr>         
         <tr>
-            <td>Lezione 22 12/12/25</td>
-            <td>coNP e coNP-completezza. Complessità di spazio: definizioni ed esempi. Classi PSPACE, L, NPSPACE, NL. PATH in SPACE(log^2 n).</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture22_2526.pdf" target="_blank">PDF</a>]</td>
-        </tr>
-        <tr>
-            <td>Lezione 23 17/12/25</td>
-            <td>Teorema di Savitch. PATH in NL. NL-completezza. Riduzioni in spazio logaritmico. Teoremi di gerarchia tempo e spazio.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture23_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>Lezione 22 16/12/26</td>
+            <td>coNP e coNP-completezza.</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture22_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <tr>
-            <td>Lezione 24 22/12/25</td>
-            <td>Esercizi di complessità.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture24_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>Lezione 23 21/12/26</td>
+            <td>Esercizi di complessità. Complessità di spazio: definizioni ed esempi. Classi PSPACE, L, NPSPACE, NL.</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture23_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
-        --->
+        <tr>
+            <td>Lezione 24 22/12/26</td>
+            <td>PATH in SPACE(log^2 n). Teorema di Savitch. PATH in NL. NL-completezza. Riduzioni in spazio logaritmico. Teoremi di gerarchia tempo e spazio.</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/acc_lecture24_2627.pdf" target="_blank">PDF</a>]</td>
+        </tr>
     </tbody>
 </table>

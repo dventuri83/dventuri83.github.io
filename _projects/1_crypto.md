@@ -99,26 +99,21 @@ You may also find useful the following lecture notes from a past edition of the 
 </ul>
 
 <h2>Exams</h2>
-The exam dates for academic year 2026/2027 will appear below when available.
+The exam dates for academic year 2026/2027 are indicated below. Please always register via Infostud.
 <br>
-<u><em>Exam 0</em></u>. Reserved to part-time and working students from the past academic year (you must make a formal request to the secretariat; registration via Infostud is still required). Date: 30/10/26. Aula: 4 De Lollis (RM158). Time: 08:30-11:30. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame07_2526_scores.pdf">pdf</a>].
-<!---
-The exam dates for academic year 2025/2026 are indicated below. Please always register via Infostud.
+<u><em>Exam 1</em></u>. Date: 12/01/27. Aula: 3 De Lollis (RM158). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame01_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Exam 1</em></u>. Date: 13/01/26. Aula: 3L (RM018). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame01_2526_scores.pdf">pdf</a>].
+<u><em>Exam 2</em></u>. Date: 09/02/27. Aula: 3 De Lollis (RM158). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame02_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Exam 2</em></u>. Date: 10/02/26. Aula: 3L (RM018). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame02_2526_scores.pdf">pdf</a>].
+<u><em>Exam 3</em></u>. Reserved to part-time and working students (you must make a formal request to the secretariat; registration via Infostud is still required). Date: TBD. Aula: TBD. Time: TBD. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame03_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Exam 3</em></u>. Reserved to part-time and working students (you must make a formal request to the secretariat; registration via Infostud is still required). Date: 31/03/26. Aula: 1L (RM018). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame03_2526_scores.pdf">pdf</a>].
+<u><em>Exam 4</em></u>. Date: 08/06/27. Aula: 4 De Lollis (RM158). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame04_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Exam 4</em></u>. Date: 09/06/26. Aula: 3L (RM018). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame04_2526_scores.pdf">pdf</a>].
+<u><em>Exam 5</em></u>. Date: 06/07/27. Aula: 4 De Lollis (RM158). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame05_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Exam 5</em></u>. Date: 14/07/26. Aula: 3L (RM018). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame05_2526_scores.pdf">pdf</a>].
+<u><em>Exam 6</em></u>. Date: 14/09/27. Aula: 4 De Lollis (RM158). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame06_2627_scores.pdf">pdf</a>].
 <br>
-<u><em>Exam 6</em></u>. Date: 08/09/26. Aula: 3L (RM018). Time: 10:00-13:00. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame06_2526_scores.pdf">pdf</a>].
-<br>
-<u><em>Exam 7</em></u>. Reserved to part-time and working students (you must make a formal request to the secretariat; registration in Infostud is still required). Date: TBA. Aula: TBA. Time: TBA. <em>Scores</em> [<a href="https://dventuri83.github.io/">pdf</a>].
---->
+<u><em>Exam 7</em></u>. Reserved to part-time and working students (you must make a formal request to the secretariat; registration in Infostud is still required). Date: TBD. Aula: TBD. Time: TBD. <em>Scores</em> [<a href="https://dventuri83.github.io/assets/pdf/crypto_esame07_2627_scores.pdf">pdf</a>].
 
 <h2>Announcements</h2>
 <u>22/09/2026:</u> The course will start on September 25, 2026.
@@ -133,7 +128,7 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
 <br>
 <u>03/12/2026:</u> The lecture on 18/12/2026 will not take place.
 <br>
-<u>04/12/2026:</u> We will instead have additional lectures on 17/12/2026 (09:30-12:30, Aula RE3 - RM019), on 21/12/2026 (14:00-16:00, Aula RE2 - RM019) and on 22/12/2026 (10:00-13:00, Aula RE1 - RM019).
+<u>16/12/2026:</u> We will instead have additional lectures on 17/12/2026 (09:30-12:30, Aula RE3 - RM019) and on 21/12/2026 (14:00-16:00, Aula RE2 - RM019).
 <br>
 <!---
 <u>03/12/2025:</u> The students are invited to express their preference about the last topic to be covered in the final lectures of the course. Please vote only once using <a href="https://forms.gle/yo4HpH77DvUZTLHg9">this link</a>.
@@ -244,27 +239,27 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
             <td>Full-domain hash signatures and the random oracle model. Identification schemes and passive security. The Fiat-Shamir transformation.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture19_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
-        <!---             
         <tr>
-            <td>Lecture 20 02/12/25</td>
+            <td>Lecture 20 15/12/26</td>
             <td>Proof that honest-verifier zero knowledge and special soundness imply passive security. The Schnorr protocol. Definitions of honest-verifier zero knowledge and special soundness.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture20_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture20_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <tr>
-            <td>Lecture 21 05/12/25</td>
-            <td>Lattices. The short integer solution (SIS) problem and the learning with errors (LWE) problem.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture21_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>Lecture 21 17/12/26</td>
+            <td>Lattices. The short integer solution (SIS) problem and the learning with errors (LWE) problem. Regev's PKE. Lattice trapdoors. Signatures from lattices.</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture21_2627.pdf" target="_blank">PDF</a>]</td>
+        </tr> 
+        <tr>
+            <td>Lecture 22 21/12/26</td>
+            <td>Exercises.</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture22_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <tr>
-            <td>Lecture 22 09/12/25</td>
-            <td>Regev's PKE. Lattice trapdoors. Signatures from lattices.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture22_2526.pdf" target="_blank">PDF</a>]</td>
+            <td>Lecture 23 22/12/26</td>
+            <td>TBD.</td>
+            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture23_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
-        <tr>
-            <td>Lecture 23 12/12/25</td>
-            <td>Identity-based encryption: definitions and constructions.</td>
-            <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture23_2526.pdf" target="_blank">PDF</a>]</td>
-        </tr>
+        <!---                                    
         <tr>
             <td>Lecture 24 16/12/25</td>
             <td>Identity-based encryption: applications.</td>
