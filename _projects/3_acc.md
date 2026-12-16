@@ -96,7 +96,7 @@ Le date degli esami per l'anno accademico 2026/2027 sono elencate di seguito. La
 <u>03/12/2026:</u> La lezione del 18/12/2026 non avrà luogo. 
 <br>
 <br>
-<u>16/12/2026:</u> Le lezioni di recupero avranno luogo il 21/12/2026 (08:00-13:00, Aula RE2 - RM019) e il 22/12/2026 (10:00-13:00, Aula RE1 - RM019).
+<u>16/12/2026:</u> Le lezioni di recupero avranno luogo il 21/12/2026 (08:00-13:00, Aula RE2 - RM109) e il 22/12/2026 (10:00-13:00, Aula RE1 - RM109).
 <!---
 <u>30/10/2025:</u> La lezione del 31 ottobre sarà un'esercitazione e avrà luogo in Aula Magna - Viale Regina Elena 295. La lezione del 5 novembre non avrà luogo.
 <br>

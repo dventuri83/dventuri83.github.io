@@ -128,7 +128,7 @@ The exam dates for academic year 2026/2027 are indicated below. Please always re
 <br>
 <u>03/12/2026:</u> The lecture on 18/12/2026 will not take place.
 <br>
-<u>16/12/2026:</u> We will instead have additional lectures on 17/12/2026 (09:30-12:30, Aula RE3 - RM019) and on 21/12/2026 (14:00-16:00, Aula RE2 - RM019).
+<u>16/12/2026:</u> We will instead have additional lectures on 17/12/2026 (09:30-12:30, Aula RE3 - RM109) and on 21/12/2026 (14:00-16:00, Aula RE2 - RM109).
 <br>
 <!---
 <u>03/12/2025:</u> The students are invited to express their preference about the last topic to be covered in the final lectures of the course. Please vote only once using <a href="https://forms.gle/yo4HpH77DvUZTLHg9">this link</a>.
