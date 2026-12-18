@@ -246,7 +246,7 @@ The exam dates for academic year 2026/2027 are indicated below. Please always re
         </tr>
         <tr>
             <td>Lecture 21 17/12/26</td>
-            <td>Lattices. The short integer solution (SIS) problem and the learning with errors (LWE) problem. Regev's PKE. Lattice trapdoors. Signatures from lattices.</td>
+            <td>Lattices. The short integer solution (SIS) problem and the learning with errors (LWE) problem. Regev's PKE. Fujisaki-Okamoto.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture21_2627.pdf" target="_blank">PDF</a>]</td>
         </tr> 
         <tr>
@@ -256,7 +256,7 @@ The exam dates for academic year 2026/2027 are indicated below. Please always re
         </tr>
         <tr>
             <td>Lecture 23 22/12/26</td>
-            <td>TBD.</td>
+            <td>Lattice trapdoors and applications. Zero knowledge for all of NP.</td>
             <td>[<a href="https://dventuri83.github.io/assets/pdf/crypto_lecture23_2627.pdf" target="_blank">PDF</a>]</td>
         </tr>
         <!---                                    

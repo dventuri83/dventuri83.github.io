@@ -251,12 +251,12 @@ The exam dates for academic year 2025/2026 are indicated below. Please always re
         </tr>                                                                     
         <tr>
             <td>Lecture 21 17/12/26</td>
-            <td>Altcoins: Algorand and Zerocash. Introduction to multi-party computation. Coin tossing and oblivious transfer.</td>
-            <td>Chapter 8</td>
+            <td>Altcoins: Algorand Filecoin and Zerocash.</td>
+            <td>Chapter 7</td>
         </tr>
         <tr>
             <td>Lecture 22 22/12/26</td>
-            <td>Yao's protocol for semi-honest and malicious adversaries.</td>
+            <td>Introduction to multi-party computation. Coin tossing and oblivious transfer. Yao's protocol for semi-honest and malicious adversaries.</td>
             <td>Chapter 8</td>
         </tr>
         <!---                 
